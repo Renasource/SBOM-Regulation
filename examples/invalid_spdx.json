@@ -1,0 +1,21 @@
+{
+  "spdxVersion": "SPDX-2.3",
+  "dataLicense": "CC0-1.0",
+  "SPDXID": "SPDXRef-DOCUMENT",
+  "name": "Incomplete-SBOM",
+  "documentNamespace": "https://example.com/sbom/incomplete",
+  "creationInfo": {
+    "created": "2025-01-10T12:00:00Z",
+    "creators": [
+      "Tool: manual-tool"
+    ]
+  },
+  "packages": [
+    {
+      "SPDXID": "SPDXRef-Package-1",
+      "name": "some-package",
+      "downloadLocation": "NOASSERTION",
+      "filesAnalyzed": false
+    }
+  ]
+}

@@ -1,0 +1,136 @@
+{
+  "bomFormat": "CycloneDX",
+  "specVersion": "1.4",
+  "serialNumber": "urn:uuid:3e671687-395b-41f5-a30f-a58921a69b79",
+  "version": 1,
+  "metadata": {
+    "timestamp": "2025-01-10T12:00:00Z",
+    "tools": [
+      {
+        "vendor": "Acme Corporation",
+        "name": "sbom-generator",
+        "version": "1.0.0"
+      }
+    ],
+    "authors": [
+      {
+        "name": "Security Team",
+        "email": "security@acme.com"
+      }
+    ],
+    "component": {
+      "type": "application",
+      "bom-ref": "pkg:github/acme/webapp@2.1.0",
+      "name": "WebApp",
+      "version": "2.1.0",
+      "description": "A sample web application",
+      "purl": "pkg:github/acme/webapp@2.1.0",
+      "supplier": {
+        "name": "Acme Corporation",
+        "url": ["https://acme.com"]
+      }
+    }
+  },
+  "components": [
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/express@4.18.2",
+      "name": "express",
+      "version": "4.18.2",
+      "description": "Fast, unopinionated, minimalist web framework",
+      "purl": "pkg:npm/express@4.18.2",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "5ae68c2f0462e0806e32f6c3c2c5b4fdc2d0e2e9e8c3f1b2d3c4e5f6a7b8c9d0"
+        }
+      ],
+      "supplier": {
+        "name": "OpenJS Foundation",
+        "url": ["https://openjsf.org"]
+      },
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://expressjs.com"
+        },
+        {
+          "type": "distribution",
+          "url": "https://registry.npmjs.org/express/-/express-4.18.2.tgz"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/react@18.2.0",
+      "name": "react",
+      "version": "18.2.0",
+      "description": "React is a JavaScript library for building user interfaces",
+      "purl": "pkg:npm/react@18.2.0",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "1a2b3c4d5e6f7a8b9c0d1e2f3a4b5c6d7e8f9a0b1c2d3e4f5a6b7c8d9e0f1a2b"
+        }
+      ],
+      "supplier": {
+        "name": "Facebook, Inc."
+      }
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/lodash@4.17.21",
+      "name": "lodash",
+      "version": "4.17.21",
+      "description": "Lodash modular utilities",
+      "purl": "pkg:npm/lodash@4.17.21",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ],
+      "supplier": {
+        "name": "Lodash Team"
+      }
+    }
+  ],
+  "dependencies": [
+    {
+      "ref": "pkg:github/acme/webapp@2.1.0",
+      "dependsOn": [
+        "pkg:npm/express@4.18.2",
+        "pkg:npm/react@18.2.0"
+      ]
+    },
+    {
+      "ref": "pkg:npm/express@4.18.2",
+      "dependsOn": [
+        "pkg:npm/lodash@4.17.21"
+      ]
+    },
+    {
+      "ref": "pkg:npm/react@18.2.0",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:npm/lodash@4.17.21",
+      "dependsOn": []
+    }
+  ]
+}
